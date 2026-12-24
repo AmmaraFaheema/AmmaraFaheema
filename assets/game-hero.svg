@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090414"/>
+      <stop offset="60%" stop-color="#140624"/>
+      <stop offset="100%" stop-color="#1f0836"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+      @keyframes blinkText {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.25; }
+      }
+      @keyframes runnerMove {
+        0%   { transform: translate(60px, 212px); }
+        20%  { transform: translate(210px, 212px); }
+        30%  { transform: translate(285px, 174px); }
+        45%  { transform: translate(390px, 212px); }
+        65%  { transform: translate(540px, 212px); }
+        75%  { transform: translate(620px, 168px); }
+        90%  { transform: translate(740px, 212px); }
+        100% { transform: translate(60px, 212px); }
+      }
+      @keyframes coinFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.95; }
+        50% { transform: translateY(-7px); opacity: 1; }
+      }
+      @keyframes pillFloat1 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes pillFloat2 {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(5px); }
+      }
+      @keyframes scanline {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(300px); }
+      }
+      .s1 { animation: twinkle 2.1s ease-in-out infinite; }
+      .s2 { animation: twinkle 2.9s ease-in-out 0.7s infinite; }
+      .s3 { animation: twinkle 1.7s ease-in-out 1.3s infinite; }
+      .press-start { animation: blinkText 1.2s infinite; }
+      .runner { animation: runnerMove 10s ease-in-out infinite; }
+      .coin1 { animation: coinFloat 1.8s ease-in-out infinite; }
+      .coin2 { animation: coinFloat 2.1s ease-in-out 0.6s infinite; }
+      .pill1 { animation: pillFloat1 3.4s ease-in-out infinite; }
+      .pill2 { animation: pillFloat2 3.8s ease-in-out 0.5s infinite; }
+      .pill3 { animation: pillFloat1 3.2s ease-in-out 1.0s infinite; }
+      .scan { animation: scanline 6s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Night Sky Background + Solid Pink Border -->
+  <rect x="1.5" y="1.5" width="857" height="297" rx="14" fill="url(#skyGrad)" stroke="#f472b6" stroke-width="1.8"/>
+
+  <!-- Subtle Moving Scanline -->
+  <rect x="3" y="0" width="854" height="2" fill="#f472b6" opacity="0.08" class="scan"/>
+
+  <!-- Game HUD Top Bar -->
+  <text x="28" y="32" class="mono" font-size="11" font-weight="700" fill="#f472b6" letter-spacing="1.5">SCORE 09800</text>
+  <text x="355" y="32" class="mono press-start" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="2">[ INSERT COIN · PLAY ]</text>
+  <text x="720" y="32" class="mono" font-size="11" font-weight="700" fill="#facc15" letter-spacing="1.5">STAGE 2026</text>
+
+  <!-- Twinkling Stars -->
+  <circle cx="72" cy="70" r="1.5" fill="#ffffff" class="s1"/>
+  <circle cx="155" cy="54" r="2" fill="#f472b6" class="s2"/>
+  <circle cx="245" cy="82" r="1.3" fill="#38bdf8" class="s3"/>
+  <circle cx="615" cy="60" r="1.8" fill="#ffffff" class="s1"/>
+  <circle cx="705" cy="86" r="1.4" fill="#a78bfa" class="s2"/>
+  <circle cx="810" cy="64" r="2" fill="#38bdf8" class="s3"/>
+
+  <!-- Crescent Moon (top right) -->
+  <circle cx="775" cy="78" r="22" fill="#fde68a" opacity="0.9"/>
+  <circle cx="786" cy="72" r="19" fill="#0d051a"/>
+
+  <!-- Neon Marquee Sign: ammarafaheema -->
+  <rect x="270" y="54" width="320" height="58" rx="12" fill="#120520" stroke="#f472b6" stroke-width="2.5" filter="url(#neonGlow)"/>
+  <line x1="315" y1="112" x2="315" y2="140" stroke="#475569" stroke-width="3"/>
+  <line x1="545" y1="112" x2="545" y2="140" stroke="#475569" stroke-width="3"/>
+  <text x="430" y="92" text-anchor="middle" class="mono" font-size="25" font-weight="800" fill="#ffffff" filter="url(#neonGlow)">ammarafaheema</text>
+
+  <!-- Floating Neon Stat Pills -->
+  <g class="pill1">
+    <rect x="78" y="136" width="142" height="40" rx="9" fill="#0b0618" stroke="#a855f7" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <text x="149" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#e9d5ff">⚡ KOTLIN · 42%</text>
+  </g>
+
+  <g class="pill2">
+    <rect x="359" y="142" width="142" height="40" rx="9" fill="#0b0618" stroke="#06b6d4" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <text x="430" y="167" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#cffafe">🌐 WEB · 38%</text>
+  </g>
+
+  <g class="pill3">
+    <rect x="640" y="136" width="142" height="40" rx="9" fill="#0b0618" stroke="#facc15" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <text x="711" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fef08a">🤖 AI/ML · 20%</text>
+  </g>
+
+  <!-- Neon Skyline / Platformer Ground -->
+  <g transform="translate(28, 195)">
+    <rect x="0" y="45" width="24" height="22" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="30" y="38" width="24" height="29" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="60" y="48" width="24" height="19" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="90" y="32" width="24" height="35" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="120" y="45" width="24" height="22" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="150" y="40" width="24" height="27" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="180" y="48" width="24" height="19" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="210" y="25" width="24" height="42" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="240" y="10" width="24" height="57" fill="#0d051a" stroke="#a855f7" stroke-width="1.2"/>
+    <rect x="270" y="38" width="24" height="29" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="300" y="46" width="24" height="21" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="330" y="42" width="24" height="25" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="360" y="48" width="24" height="19" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="390" y="34" width="24" height="33" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="420" y="45" width="24" height="22" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="450" y="40" width="24" height="27" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="480" y="48" width="24" height="19" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="510" y="36" width="24" height="31" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="540" y="45" width="24" height="22" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="570" y="14" width="24" height="53" fill="#0d051a" stroke="#f472b6" stroke-width="1.2"/>
+    <rect x="600" y="28" width="24" height="39" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="630" y="44" width="24" height="23" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="660" y="38" width="24" height="29" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="690" y="46" width="24" height="21" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+    <rect x="720" y="32" width="24" height="35" fill="#0d051a" stroke="#06b6d4" stroke-width="1"/>
+    <rect x="750" y="44" width="24" height="23" fill="#0d051a" stroke="#f472b6" stroke-width="1"/>
+    <rect x="780" y="48" width="24" height="19" fill="#0d051a" stroke="#a855f7" stroke-width="1"/>
+  </g>
+
+  <!-- Glowing Collectible Code Orbs -->
+  <g class="coin1" filter="url(#neonGlow)">
+    <circle cx="285" cy="186" r="7" fill="#facc15" stroke="#fef08a" stroke-width="1.5"/>
+    <text x="285" y="189" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#090414">★</text>
+  </g>
+  <g class="coin2" filter="url(#neonGlow)">
+    <circle cx="620" cy="180" r="7" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.5"/>
+    <text x="620" y="183" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#090414">⚡</text>
+  </g>
+
+  <!-- Animated Pixel Runner / Cyber Bot -->
+  <g class="runner" filter="url(#neonGlow)">
+    <rect x="-8" y="-14" width="16" height="16" rx="4" fill="#f472b6" stroke="#ffffff" stroke-width="1.2"/>
+    <rect x="-4" y="-10" width="3" height="3" fill="#090414"/>
+    <rect x="2" y="-10" width="3" height="3" fill="#090414"/>
+    <rect x="-5" y="2" width="4" height="5" rx="1" fill="#38bdf8"/>
+    <rect x="1" y="2" width="4" height="5" rx="1" fill="#38bdf8"/>
+  </g>
+
+  <!-- Ground Baseline -->
+  <line x1="28" y1="263" x2="832" y2="263" stroke="#f472b6" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Bottom Game Status Bar -->
+  <text x="28" y="284" class="mono" font-size="10.5" fill="#94a3b8">quest: building interactive software · 8+ projects shipped</text>
+  <text x="712" y="284" class="mono" font-size="10.5" fill="#f472b6">github.com/AmmaraFaheema</text>
+</svg>

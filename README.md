@@ -1,10 +1,10 @@
 <div align="center">
 
-<!-- HERO INTRO CARD -->
-<img src="./assets/intro-card.svg" alt="Hi There! I'm Ammara Faheema Ghania" width="100%" />
+<!-- ANIMATED GAME INTERFACE HERO (TOP) -->
+<img src="./assets/game-hero.svg" alt="Ammara's Interactive Game Interface" width="100%" />
 
-<!-- ANIMATED ARCADE HERO BANNER -->
-<img src="./assets/hero-arcade.svg" alt="Signal Run - Ammara Faheema Arcade Banner" width="100%" />
+<!-- HERO INTRO CARD -->
+<img src="./assets/intro-card.svg" alt="Hello, World! I'm Ammara Faheema Ghania" width="100%" />
 
 </div>
 
@@ -103,7 +103,6 @@
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-      <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
       <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
       <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
     </td>

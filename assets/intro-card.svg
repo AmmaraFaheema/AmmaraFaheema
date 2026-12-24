@@ -7,11 +7,6 @@
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes blinkCursor {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-      .cursor { animation: blinkCursor 1s infinite; }
     </style>
   </defs>
 
@@ -21,9 +16,8 @@
   <!-- Pink Eyebrow -->
   <text x="32" y="40" class="mono" font-size="12" font-weight="700" fill="#f472b6" letter-spacing="2">HELLO, WORLD !</text>
 
-  <!-- Name + Blinking Cursor -->
+  <!-- Name -->
   <text x="32" y="84" class="sans" font-size="32" font-weight="800" fill="#f8fafc">I'm Ammara Faheema Ghania</text>
-  <rect x="488" y="60" width="3" height="28" rx="1.5" fill="#f472b6" class="cursor"/>
 
   <!-- Tagline (no mention of Web Dev or UI/UX) -->
   <text x="32" y="114" class="sans" font-size="14.5" fill="#cbd5e1">Tech explorer. Turning curiosity and late nights into clean commits.</text>

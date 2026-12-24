@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" width="100%" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#131129"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="shipGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes floatAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(5px); }
+      }
+      @keyframes flyShip {
+        0% { transform: translate(40px, 145px); }
+        25% { transform: translate(230px, 125px); }
+        50% { transform: translate(430px, 150px); }
+        75% { transform: translate(630px, 120px); }
+        100% { transform: translate(780px, 140px); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes thruster {
+        0%, 100% { transform: scaleX(1); opacity: 0.9; }
+        50% { transform: scaleX(1.5); opacity: 0.4; }
+      }
+      .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+      .star2 { animation: twinkle 3.1s ease-in-out 0.8s infinite; }
+      .star3 { animation: twinkle 1.9s ease-in-out 1.4s infinite; }
+      .ship { animation: flyShip 9s ease-in-out infinite alternate; }
+      .flame { animation: thruster 0.35s ease-in-out infinite; transform-origin: right center; }
+      .badge1 { animation: floatSlow 3.5s ease-in-out infinite; }
+      .badge2 { animation: floatAlt 4.0s ease-in-out 0.5s infinite; }
+      .badge3 { animation: floatSlow 3.8s ease-in-out 1.0s infinite; }
+      .badge4 { animation: floatAlt 3.3s ease-in-out 1.3s infinite; }
+      .tile-hi { animation: pulseDot 2.8s ease-in-out infinite; }
+      .tile-hi2 { animation: pulseDot 3.4s ease-in-out 1.1s infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="858" height="278" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="3" rx="2" fill="url(#neonLine)"/>
+
+  <!-- Top Arcade Bar -->
+  <text x="28" y="34" class="mono" font-size="11" font-weight="700" fill="#f472b6" letter-spacing="1.5">SIGNAL RUN · @AMMARAFAHEEMA</text>
+  <circle cx="718" cy="30" r="4" fill="#22c55e" class="star1"/>
+  <text x="730" y="34" class="mono" font-size="11" font-weight="700" fill="#eab308" letter-spacing="1">LVL 2026 · ONLINE</text>
+
+  <!-- Twinkling Stars -->
+  <circle cx="80" cy="65" r="1.5" fill="#e2e8f0" class="star1"/>
+  <circle cx="195" cy="52" r="2" fill="#38bdf8" class="star2"/>
+  <circle cx="340" cy="60" r="1.5" fill="#f472b6" class="star3"/>
+  <circle cx="490" cy="50" r="1.8" fill="#a78bfa" class="star1"/>
+  <circle cx="620" cy="66" r="1.5" fill="#e2e8f0" class="star2"/>
+  <circle cx="790" cy="58" r="2" fill="#38bdf8" class="star3"/>
+
+  <!-- Contribution-style Arcade Grid -->
+  <g transform="translate(28, 82)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="22" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="44" y="0" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="66" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="88" y="0" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="110" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="132" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="154" y="0" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi"/>
+    <rect x="176" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="198" y="0" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="220" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="242" y="0" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi2"/>
+    <rect x="264" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="286" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="308" y="0" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="330" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="352" y="0" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi"/>
+    <rect x="374" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="396" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="418" y="0" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="440" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="462" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="484" y="0" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi2"/>
+    <rect x="506" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="528" y="0" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="550" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="572" y="0" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi"/>
+    <rect x="594" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="616" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="638" y="0" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="660" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="682" y="0" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi2"/>
+    <rect x="704" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="726" y="0" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="748" y="0" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="770" y="0" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi"/>
+
+    <!-- Row 2 -->
+    <rect x="0" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="22" y="22" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="44" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="66" y="22" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi2"/>
+    <rect x="88" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="110" y="22" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="132" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="154" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="176" y="22" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi"/>
+    <rect x="198" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="220" y="22" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="242" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="264" y="22" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi2"/>
+    <rect x="286" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="308" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="330" y="22" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi"/>
+    <rect x="352" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="374" y="22" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="396" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="418" y="22" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi2"/>
+    <rect x="440" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="462" y="22" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="484" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="506" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="528" y="22" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi"/>
+    <rect x="550" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="572" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="594" y="22" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi2"/>
+    <rect x="616" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="638" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="660" y="22" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi"/>
+    <rect x="682" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="704" y="22" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="726" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="748" y="22" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi2"/>
+    <rect x="770" y="22" width="16" height="16" rx="3" fill="#161b22"/>
+
+    <!-- Row 3 -->
+    <rect x="0" y="44" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="22" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="44" y="44" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi"/>
+    <rect x="66" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="88" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="110" y="44" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi2"/>
+    <rect x="132" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="154" y="44" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="176" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="198" y="44" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi"/>
+    <rect x="220" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="242" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="264" y="44" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi2"/>
+    <rect x="286" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="308" y="44" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="330" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="352" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="374" y="44" width="16" height="16" rx="3" fill="#7c3aed" class="tile-hi"/>
+    <rect x="396" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="418" y="44" width="16" height="16" rx="3" fill="#1f2937"/>
+    <rect x="440" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="462" y="44" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi2"/>
+    <rect x="484" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="506" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="528" y="44" width="16" height="16" rx="3" fill="#06b6d4" class="tile-hi"/>
+    <rect x="550" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="572" y="44" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="594" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="616" y="44" width="16" height="16" rx="3" fill="#ec4899" class="tile-hi2"/>
+    <rect x="638" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="660" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="682" y="44" width="16" height="16" rx="3" fill="#22c55e" class="tile-hi"/>
+    <rect x="704" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="726" y="44" width="16" height="16" rx="3" fill="#312e81"/>
+    <rect x="748" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+    <rect x="770" y="44" width="16" height="16" rx="3" fill="#161b22"/>
+  </g>
+
+  <!-- Animated Arcade Ship -->
+  <g class="ship" filter="url(#glow)">
+    <polygon points="-22,0 -6,-6 -6,6" fill="#f59e0b" class="flame"/>
+    <polygon points="-14,0 -4,-3 -4,3" fill="#fef08a" class="flame"/>
+    <polygon points="-4,-11 24,0 -4,11 2,0" fill="url(#shipGrad)" stroke="#ffffff" stroke-width="1"/>
+    <circle cx="8" cy="0" r="3" fill="#0d1117"/>
+  </g>
+
+  <!-- Floating Skill Pills -->
+  <g class="badge1">
+    <rect x="28" y="182" width="175" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <text x="44" y="202" class="mono" font-size="10" fill="#8b949e">FOCUS</text>
+    <text x="44" y="222" class="sans" font-size="14" font-weight="700" fill="#f0f6fc">Web &amp; Mobile</text>
+  </g>
+
+  <g class="badge2">
+    <rect x="219" y="182" width="175" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <text x="235" y="202" class="mono" font-size="10" fill="#8b949e">DESIGN</text>
+    <text x="235" y="222" class="sans" font-size="14" font-weight="700" fill="#f472b6">UI/UX &amp; Figma</text>
+  </g>
+
+  <g class="badge3">
+    <rect x="410" y="182" width="175" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <text x="426" y="202" class="mono" font-size="10" fill="#8b949e">CORE STACK</text>
+    <text x="426" y="222" class="sans" font-size="14" font-weight="700" fill="#a78bfa">Kotlin · Web · Go</text>
+  </g>
+
+  <g class="badge4">
+    <rect x="601" y="182" width="231" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+    <text x="617" y="202" class="mono" font-size="10" fill="#8b949e">STATUS</text>
+    <text x="617" y="222" class="sans" font-size="14" font-weight="700" fill="#38bdf8">Open to Collaborate</text>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="28" y="260" class="mono" font-size="10" fill="#6e7681">The ship cruises through my coding journey · Always learning &amp; building</text>
+  <text x="712" y="260" class="mono" font-size="10" fill="#6e7681">github.com/AmmaraFaheema</text>
+</svg>

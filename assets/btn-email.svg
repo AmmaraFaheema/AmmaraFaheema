@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 64" width="420" height="64">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="417" height="61" rx="12" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+  <rect x="20" y="18" width="28" height="28" rx="8" fill="#0d051a" stroke="#f472b6" stroke-width="1.2"/>
+  <text x="34" y="37" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f472b6">@</text>
+  <text x="64" y="28" class="mono" font-size="10.5" font-weight="700" fill="#f472b6" letter-spacing="1.5">EMAIL</text>
+  <text x="64" y="46" class="sans" font-size="15" font-weight="700" fill="#f8fafc">ammarafae@gmail.com</text>
+</svg>

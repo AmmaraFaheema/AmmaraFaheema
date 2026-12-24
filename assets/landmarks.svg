@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="100%" height="660">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Row 1 -->
+  <!-- LANDMARK 01 -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 01</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">Bloomie (Android)</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Companion &amp; wellness tracking Android app.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#7f52ff"/>
+    <polygon points="30,116 40,116 35,121 40,126 30,126" fill="#ffffff"/>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Kotlin · Jetpack Compose</text>
+  </g>
+
+  <!-- LANDMARK 02 -->
+  <g transform="translate(440, 2)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 02</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">BetterEat</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Full-stack web app with Laravel &amp; MySQL.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#ff2d20"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#ffffff">LV</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Laravel · PHP · MySQL</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- LANDMARK 03 -->
+  <g transform="translate(2, 170)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 03</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">EntreSpace Website</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Entrepreneurship landing page &amp; article portal.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#e34f26"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">HTML5 · CSS3</text>
+  </g>
+
+  <!-- LANDMARK 04 -->
+  <g transform="translate(440, 170)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 04</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">EduVerse Library</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Multi-page digital library catalog &amp; articles.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#1572b6"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#ffffff">CSS</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">HTML5 · CSS3</text>
+  </g>
+
+  <!-- Row 3 -->
+  <!-- LANDMARK 05 -->
+  <g transform="translate(2, 338)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 05</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">Chat-App</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Lightweight real-time messaging application.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#00add8"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#ffffff">Go</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Go</text>
+  </g>
+
+  <!-- LANDMARK 06 -->
+  <g transform="translate(440, 338)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 06</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">Aplikasi Perangkat Bergerak</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Mobile app development &amp; Kotlin fundamentals.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#7f52ff"/>
+    <polygon points="30,116 40,116 35,121 40,126 30,126" fill="#ffffff"/>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Kotlin · Android</text>
+  </g>
+
+  <!-- Row 4 -->
+  <!-- LANDMARK 07 -->
+  <g transform="translate(2, 506)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 07</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">YOLOv7 &amp; MediaPipe Pose</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Human pose estimation &amp; detection pipeline.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#3776ab"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#ffd43b">Py</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Python · Computer Vision</text>
+  </g>
+
+  <!-- LANDMARK 08 -->
+  <g transform="translate(440, 506)">
+    <rect x="0" y="0" width="418" height="150" rx="14" fill="#140624" stroke="#f472b6" stroke-width="1.5"/>
+    <text x="26" y="34" class="mono" font-size="11.5" font-weight="700" fill="#f472b6" letter-spacing="2">LANDMARK 08</text>
+    <text x="26" y="66" class="sans" font-size="17.5" font-weight="700" fill="#f8fafc">Fashion-MNIST MLP &amp; JST</text>
+    <text x="26" y="90" class="sans" font-size="12.5" fill="#cbd5e1">Neural network image classification project.</text>
+    <rect x="26" y="112" width="18" height="18" rx="4" fill="#3776ab"/>
+    <text x="35" y="124" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#ffd43b">Py</text>
+    <text x="52" y="125" class="mono" font-size="11.5" fill="#e2e8f0">Python · Deep Learning</text>
+  </g>
+</svg>

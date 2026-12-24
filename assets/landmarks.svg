@@ -17,20 +17,20 @@
   <g transform="translate(32, 62)">
     <rect x="0" y="0" width="388" height="116" rx="12" fill="#1b0a33" stroke="#3b1d5e" stroke-width="1.2"/>
     <text x="22" y="36" class="sans" font-size="17" font-weight="700" fill="#f8fafc">MyLentera</text>
-    <text x="22" y="59" class="sans" font-size="12" fill="#cbd5e1">Live web application · mylentera.vercel.app</text>
-    <rect x="22" y="79" width="18" height="18" rx="4" fill="#f7df1e"/>
-    <text x="31" y="91" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#111827">JS</text>
-    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">Web App · Vercel</text>
+    <text x="22" y="59" class="sans" font-size="12" fill="#cbd5e1">AI-integrated elderly care web platform.</text>
+    <rect x="22" y="79" width="18" height="18" rx="4" fill="#000000" stroke="#475569" stroke-width="1"/>
+    <text x="31" y="91" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#ffffff">N</text>
+    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">Next.js · React · CSS</text>
   </g>
 
   <!-- 2: ByLoren -->
   <g transform="translate(440, 62)">
     <rect x="0" y="0" width="388" height="116" rx="12" fill="#1b0a33" stroke="#3b1d5e" stroke-width="1.2"/>
     <text x="22" y="36" class="sans" font-size="17" font-weight="700" fill="#f8fafc">ByLoren</text>
-    <text x="22" y="59" class="sans" font-size="12" fill="#cbd5e1">Live web application · byloren.vercel.app</text>
-    <rect x="22" y="79" width="18" height="18" rx="4" fill="#e34f26"/>
-    <text x="31" y="91" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
-    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">Web App · Vercel</text>
+    <text x="22" y="59" class="sans" font-size="12" fill="#cbd5e1">Contemporary outerwear e-commerce web app.</text>
+    <rect x="22" y="79" width="18" height="18" rx="4" fill="#000000" stroke="#475569" stroke-width="1"/>
+    <text x="31" y="91" text-anchor="middle" class="mono" font-size="8" font-weight="800" fill="#ffffff">N</text>
+    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">Next.js · React · CSS</text>
   </g>
 
   <!-- Row 2 -->
@@ -55,14 +55,14 @@
   </g>
 
   <!-- Row 3 -->
-  <!-- 5: Project Kavi -->
+  <!-- 5: Kavi -->
   <g transform="translate(32, 322)">
     <rect x="0" y="0" width="388" height="116" rx="12" fill="#1b0a33" stroke="#3b1d5e" stroke-width="1.2"/>
-    <text x="22" y="36" class="sans" font-size="17" font-weight="700" fill="#f8fafc">Project Kavi</text>
+    <text x="22" y="36" class="sans" font-size="17" font-weight="700" fill="#f8fafc">Kavi</text>
     <text x="22" y="59" class="sans" font-size="12" fill="#cbd5e1">Interactive web &amp; UI design implementation.</text>
     <rect x="22" y="79" width="18" height="18" rx="4" fill="#ec4899"/>
     <text x="31" y="91" text-anchor="middle" class="mono" font-size="8" font-weight="700" fill="#ffffff">KV</text>
-    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">Web · UI/UX Design</text>
+    <text x="48" y="92" class="mono" font-size="11" fill="#e2e8f0">HTML5 · CSS3 · JavaScript</text>
   </g>
 
   <!-- 6: EduVerse Library -->

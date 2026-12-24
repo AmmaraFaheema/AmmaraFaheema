@@ -19,6 +19,79 @@
 
 <br/>
 
+<!-- FEATURED PROJECTS / LANDMARKS (NO STARS) -->
+### `LANDMARKS · FEATURED PROJECTS`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 01 · MOBILE APP</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>Bloomie (Android)</b></a><br/>
+      <sub>Companion &amp; wellness tracking Android app built with Kotlin and Jetpack Compose.</sub><br/><br/>
+      <code>Kotlin</code> <code>Jetpack Compose</code> <code>Android</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 02 · WEB APP</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>BetterEat</b></a><br/>
+      <sub>Full-stack web application built with Laravel, PHP, and MySQL database architecture.</sub><br/><br/>
+      <code>Laravel</code> <code>PHP</code> <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 03 · WEB DESIGN</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>EntreSpace Website</b></a><br/>
+      <sub>Modern entrepreneurship landing page &amp; article portal with clean responsive UI.</sub><br/><br/>
+      <code>HTML5</code> <code>CSS3</code> <code>UI/UX</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 04 · WEB DESIGN</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>EduVerse Library</b></a><br/>
+      <sub>Multi-page digital library catalog, book detail pages, and educational article portal.</sub><br/><br/>
+      <code>HTML5</code> <code>CSS3</code> <code>Web Design</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 05 · BACKEND / REALTIME</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema/Chat-App"><b>Chat-App</b></a><br/>
+      <sub>Lightweight real-time messaging application powered by Go.</sub><br/><br/>
+      <code>Go</code> <code>Backend</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 06 · MOBILE / KOTLIN</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema/Pengembangan-Aplikasi-Perangkat-Bergerak"><b>Pengembangan Aplikasi Perangkat Bergerak</b></a><br/>
+      <sub>Mobile application development coursework &amp; Android UI implementations.</sub><br/><br/>
+      <code>Kotlin</code> <code>Android</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 07 · COMPUTER VISION</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>YOLOv7 &amp; MediaPipe Pose</b></a><br/>
+      <sub>Human pose estimation and object detection pipeline using YOLOv7 and MediaPipe.</sub><br/><br/>
+      <code>Python</code> <code>YOLOv7</code> <code>MediaPipe</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>LANDMARK 08 · DEEP LEARNING</b></sub><br/>
+      <a href="https://github.com/AmmaraFaheema"><b>Fashion-MNIST MLP &amp; JST</b></a><br/>
+      <sub>Neural network &amp; Multi-Layer Perceptron classification experiments in Python.</sub><br/><br/>
+      <code>Python</code> <code>Neural Network</code> <code>AI/ML</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- BILLBOARDS PROGRESS BAR (ABOVE TECH STACK) -->
+### `BILLBOARDS · LANGUAGE & SKILL DISTRIBUTION`
+
+<div align="center">
+  <img src="./assets/billboards.svg" alt="Billboards - Tech Stack Progress Bars" width="100%" />
+</div>
+
+<br/>
+
 <!-- LOADOUT / TECH STACK -->
 ### `LOADOUT · TECH STACK`
 
@@ -45,7 +118,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>TOOLS &amp; AI/ML</b></td>
+    <td><b>TOOLS &amp; DATA</b></td>
     <td>
       <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -57,28 +130,16 @@
 
 <br/>
 
-<!-- POWER-UPS / LANGUAGE STATS (NO STARS) -->
-### `POWER-UPS · MOST USED LANGUAGES`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmmaraFaheema&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=30363d&hide_title=true&langs_count=6" alt="Top Languages" width="60%" />
-</div>
-
-<br/>
-
 <!-- CONTACT & SOCIALS -->
 ### `CONNECT WITH ME`
 
 <div align="center">
 
-  <a href="https://instagram.com/USERNAME_IG_KAMU" target="_blank">
-    <img src="https://img.shields.io/badge/INSTAGRAM-@USERNAME__IG__KAMU-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/ammara.fae" target="_blank">
+    <img src="https://img.shields.io/badge/INSTAGRAM-@ammara.fae-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN_KAMU" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-Ammara%20Faheema%20Ghania-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:245150201111054@student.ub.ac.id">
-    <img src="https://img.shields.io/badge/EMAIL-245150201111054@student.ub.ac.id-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:ammarafae@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-ammarafae@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
 </div>

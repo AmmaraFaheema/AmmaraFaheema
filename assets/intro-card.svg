@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="100%" height="170">
+  <defs>
+    <linearGradient id="introBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140624"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="pinkBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blinkCursor 1s infinite; }
+    </style>
+  </defs>
+
+  <!-- Card with Pink Border matching reference -->
+  <rect x="1.5" y="1.5" width="857" height="167" rx="14" fill="url(#introBg)" stroke="url(#pinkBorder)" stroke-width="1.8"/>
+
+  <!-- Pink Eyebrow -->
+  <text x="32" y="40" class="mono" font-size="12" font-weight="700" fill="#f472b6" letter-spacing="2">HI THERE !</text>
+
+  <!-- Name + Blinking Cursor -->
+  <text x="32" y="84" class="sans" font-size="32" font-weight="800" fill="#f8fafc">I'm Ammara Faheema Ghania</text>
+  <rect x="488" y="60" width="3" height="28" rx="1.5" fill="#f472b6" class="cursor"/>
+
+  <!-- Tagline (no mention of Web Dev or UI/UX) -->
+  <text x="32" y="114" class="sans" font-size="14.5" fill="#cbd5e1">Tech explorer. Turning curiosity and late nights into clean commits.</text>
+
+  <!-- Subtle Footer Info (No Stars) -->
+  <text x="32" y="144" class="mono" font-size="11.5" fill="#94a3b8">Informatics Engineering · Universitas Brawijaya · Indonesia</text>
+</svg>

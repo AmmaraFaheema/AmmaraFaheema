@@ -1,16 +1,7 @@
 <div align="center">
 
 <!-- HERO INTRO CARD -->
-<table width="100%">
-  <tr>
-    <td align="left">
-      <sub><b>HI THERE !</b></sub>
-      <h1>I'm Ammara Faheema Ghania</h1>
-      <p>Developer &amp; UI/UX enthusiast. Turning ideas into interactive apps, websites, and smart solutions.</p>
-      <p><sub><b>Informatics Engineering · Universitas Brawijaya · Indonesia</b></sub></p>
-    </td>
-  </tr>
-</table>
+<img src="./assets/intro-card.svg" alt="Hi There! I'm Ammara Faheema Ghania" width="100%" />
 
 <!-- ANIMATED ARCADE HERO BANNER -->
 <img src="./assets/hero-arcade.svg" alt="Signal Run - Ammara Faheema Arcade Banner" width="100%" />

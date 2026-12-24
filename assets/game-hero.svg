@@ -93,18 +93,18 @@
 
   <!-- Floating Neon Stat Pills -->
   <g class="pill1">
-    <rect x="78" y="136" width="142" height="40" rx="9" fill="#0b0618" stroke="#a855f7" stroke-width="1.6" filter="url(#neonGlow)"/>
-    <text x="149" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#e9d5ff">⚡ KOTLIN · 42%</text>
+    <rect x="78" y="136" width="142" height="40" rx="9" fill="#0b0618" stroke="#06b6d4" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <text x="149" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#cffafe">🌐 WEB · 52%</text>
   </g>
 
   <g class="pill2">
-    <rect x="359" y="142" width="142" height="40" rx="9" fill="#0b0618" stroke="#06b6d4" stroke-width="1.6" filter="url(#neonGlow)"/>
-    <text x="430" y="167" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#cffafe">🌐 WEB · 38%</text>
+    <rect x="359" y="142" width="142" height="40" rx="9" fill="#0b0618" stroke="#a855f7" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <text x="430" y="167" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#e9d5ff">⚡ KOTLIN · 32%</text>
   </g>
 
   <g class="pill3">
     <rect x="640" y="136" width="142" height="40" rx="9" fill="#0b0618" stroke="#facc15" stroke-width="1.6" filter="url(#neonGlow)"/>
-    <text x="711" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fef08a">🤖 AI/ML · 20%</text>
+    <text x="711" y="161" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#fef08a">🤖 AI/ML · 16%</text>
   </g>
 
   <!-- Neon Skyline / Platformer Ground -->
